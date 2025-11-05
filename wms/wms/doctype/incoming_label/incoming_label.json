@@ -1,0 +1,182 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2025-10-24 15:50:51.816612",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "header_section",
+  "naming_series",
+  "column_break_krbs",
+  "purchase_order",
+  "transaction_date",
+  "column_break_ehbl",
+  "order_date",
+  "due_date",
+  "section_break_pdhj",
+  "supplier",
+  "supplier_address",
+  "column_break_ttsc",
+  "shipto",
+  "shipto_address",
+  "section_break_tjqa",
+  "full_receipt_for_all_lines",
+  "column_break_dwtf",
+  "expire_date",
+  "receipt_location",
+  "section_break_qsdd",
+  "table_zlmy"
+ ],
+ "fields": [
+  {
+   "fieldname": "purchase_order",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Purchase Order",
+   "options": "Purchase Order",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_qsdd",
+   "fieldtype": "Section Break",
+   "label": "Lines"
+  },
+  {
+   "fieldname": "table_zlmy",
+   "fieldtype": "Table",
+   "options": "Incoming Label Item"
+  },
+  {
+   "fieldname": "header_section",
+   "fieldtype": "Section Break",
+   "label": "Header"
+  },
+  {
+   "fieldname": "column_break_krbs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "purchase_order.supplier",
+   "fieldname": "supplier",
+   "fieldtype": "Data",
+   "label": "Supplier",
+   "options": "Supplier"
+  },
+  {
+   "fieldname": "column_break_ehbl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shipto",
+   "fieldtype": "Data",
+   "label": "Shipto"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_pdhj",
+   "fieldtype": "Section Break",
+   "label": "Supplier and Delivery information"
+  },
+  {
+   "fetch_from": "purchase_order.address_display",
+   "fieldname": "supplier_address",
+   "fieldtype": "Text Editor",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ttsc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shipto_address",
+   "fieldtype": "Text Editor",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "full_receipt_for_all_lines",
+   "fieldtype": "Check",
+   "label": "Full receipt for all lines?"
+  },
+  {
+   "fetch_from": "purchase_order.transaction_date",
+   "fieldname": "order_date",
+   "fieldtype": "Date",
+   "label": "Order Date"
+  },
+  {
+   "fetch_from": "purchase_order.schedule_date",
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date"
+  },
+  {
+   "fieldname": "section_break_tjqa",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_dwtf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "receipt_location",
+   "fieldtype": "Data",
+   "label": "Receipt location"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Transaction ID",
+   "no_copy": 1,
+   "options": "INC-LBL-.YYYY.-",
+   "print_hide": 1,
+   "reqd": 1,
+   "set_only_once": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "transaction_date",
+   "fieldtype": "Date",
+   "label": "Transaction date"
+  },
+  {
+   "fieldname": "expire_date",
+   "fieldtype": "Date",
+   "label": "Assign an expiration date value to the specified items"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Supplier",
+   "link_fieldname": "naming_series"
+  }
+ ],
+ "modified": "2025-11-05 13:39:52.949629",
+ "modified_by": "Administrator",
+ "module": "WMS",
+ "name": "Incoming Label",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,100 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-27 14:44:39.783755",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "po_number",
+  "column_break_lwem",
+  "supplier",
+  "column_break_lugv",
+  "shipto",
+  "section_break_qfkc",
+  "order_date",
+  "due_date",
+  "section_break_bxlr",
+  "table_gfcw"
+ ],
+ "fields": [
+  {
+   "fieldname": "po_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "PO number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_lwem",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Supplier",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_lugv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shipto",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Shipto",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_qfkc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "order_date",
+   "fieldtype": "Date",
+   "label": "Order date"
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date"
+  },
+  {
+   "fieldname": "section_break_bxlr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "table_gfcw",
+   "fieldtype": "Table",
+   "options": "POD Detail"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-27 15:03:49.066249",
+ "modified_by": "Administrator",
+ "module": "WMS",
+ "name": "PO Master",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

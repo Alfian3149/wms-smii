@@ -1,0 +1,110 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-04 23:15:07.605582",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "item_group_allowed_for_item_data_master_section",
+  "table_ltwq",
+  "syncronize_qad_item",
+  "purchase_order_data_section",
+  "get_purchase_order_data_from_qad",
+  "last_record_id",
+  "section_break_swwf",
+  "stock_management_method",
+  "section_break_lzoh",
+  "default_role",
+  "column_break_yvbk",
+  "default_employee"
+ ],
+ "fields": [
+  {
+   "fieldname": "get_purchase_order_data_from_qad",
+   "fieldtype": "Button",
+   "label": "Syncronize QAD purchase order"
+  },
+  {
+   "fieldname": "last_record_id",
+   "fieldtype": "Data",
+   "label": "Last Record ID"
+  },
+  {
+   "fieldname": "section_break_lzoh",
+   "fieldtype": "Section Break",
+   "label": "Default user & role"
+  },
+  {
+   "fieldname": "default_role",
+   "fieldtype": "Data",
+   "label": "Default role"
+  },
+  {
+   "fieldname": "column_break_yvbk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "default_employee",
+   "fieldtype": "Data",
+   "label": "Default Employee"
+  },
+  {
+   "fieldname": "section_break_swwf",
+   "fieldtype": "Section Break",
+   "label": "Stock method"
+  },
+  {
+   "fieldname": "stock_management_method",
+   "fieldtype": "Select",
+   "label": "Stock management method",
+   "options": "FIFO\nLIFO\nFEFO"
+  },
+  {
+   "fieldname": "item_group_allowed_for_item_data_master_section",
+   "fieldtype": "Section Break",
+   "label": "Get item for material data master"
+  },
+  {
+   "fieldname": "table_ltwq",
+   "fieldtype": "Table",
+   "label": "Item group",
+   "options": "Material Incoming Item Setting"
+  },
+  {
+   "fieldname": "purchase_order_data_section",
+   "fieldtype": "Section Break",
+   "label": "PURCHASE ORDER DATA"
+  },
+  {
+   "fieldname": "syncronize_qad_item",
+   "fieldtype": "Button",
+   "label": "Syncronize QAD item"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-11-05 11:11:48.101029",
+ "modified_by": "Administrator",
+ "module": "WMS",
+ "name": "Material Incoming Setting",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

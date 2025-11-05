@@ -1,0 +1,7 @@
+.my-custom-icon{
+    position: absolute;
+    right: 10px;
+    top: 75%;
+    cursor: pointer;
+    color: #000000ff;
+}
